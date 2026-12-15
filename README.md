@@ -65,6 +65,7 @@ _Run the notebook to generate this section._
 │   └── queries.sql                       # SQL analysis
 └── data/                                 # outputs (generated)
     ├── banks.db                          # SQLite database for sql/queries.sql
+    ├── boc_announcements.csv             # scraped official announcement table
     ├── policy_rate.csv
     ├── rate_decisions.csv                # announcement and effective dates
     ├── event_returns.csv
