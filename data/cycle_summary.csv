@@ -1,15 +1,15 @@
 bank,cycle,annual_return,annual_volatility,trading_days
 BMO,Cutting cycle,28.18,23.51,1723
-BMO,Hiking cycle,4.64,14.63,2403
+BMO,Hiking cycle,2.92,14.8,2429
 CIBC,Cutting cycle,29.03,21.8,1723
-CIBC,Hiking cycle,6.29,15.25,2403
+CIBC,Hiking cycle,4.86,15.43,2429
 National Bank,Cutting cycle,24.19,24.79,1723
-National Bank,Hiking cycle,13.98,14.45,2403
+National Bank,Hiking cycle,12.98,14.55,2429
 RBC,Cutting cycle,23.49,19.81,1723
-RBC,Hiking cycle,9.61,14.7,2403
+RBC,Hiking cycle,8.23,14.78,2429
 Scotiabank,Cutting cycle,25.54,21.56,1723
-Scotiabank,Hiking cycle,3.19,14.86,2403
+Scotiabank,Hiking cycle,1.43,14.92,2429
 TD,Cutting cycle,28.3,21.49,1723
-TD,Hiking cycle,5.89,14.83,2403
+TD,Hiking cycle,4.36,14.94,2429
 TSX,Cutting cycle,13.3,17.1,1723
-TSX,Hiking cycle,4.14,12.19,2403
+TSX,Hiking cycle,3.47,12.27,2429

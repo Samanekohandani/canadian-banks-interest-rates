@@ -1,0 +1,13 @@
+bank,direction,event_return,excess_event,week_return,excess_week,t_stat_week,n_events
+BMO,Cut,0.2,-0.18,-0.38,-0.57,-1.1,11
+BMO,Hike,0.29,0.15,1.02,0.47,1.04,19
+CIBC,Cut,0.52,0.14,0.62,0.44,0.52,11
+CIBC,Hike,0.25,0.1,1.17,0.62,1.44,19
+National Bank,Cut,0.11,-0.27,-0.03,-0.21,-0.22,11
+National Bank,Hike,0.13,-0.02,1.36,0.81,2.02,19
+RBC,Cut,-0.03,-0.41,-0.12,-0.3,-0.52,11
+RBC,Hike,-0.13,-0.28,0.64,0.09,0.22,19
+Scotiabank,Cut,0.38,0.0,0.08,-0.1,-0.17,11
+Scotiabank,Hike,0.56,0.42,0.92,0.38,0.91,19
+TD,Cut,0.87,0.49,0.73,0.54,1.05,11
+TD,Hike,0.06,-0.09,0.82,0.28,0.73,19
